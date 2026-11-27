@@ -1,0 +1,96 @@
+/* ==========================================================================
+   ZEE-R Innovations — motion layer
+   Reveals are CSS transitions driven by IntersectionObserver.
+   GSAP + ScrollTrigger handle the hero intro, counters and hero parallax.
+   Everything degrades to visible, static content.
+   ========================================================================== */
+
+/* Initial hidden state is only applied when JavaScript is running
+   (html.anim-ready is set by a tiny inline script in <head>). */
+.anim-ready [data-reveal] {
+  opacity: 0;
+  transform: translateY(26px);
+}
+
+.anim-ready [data-reveal].is-revealed {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.85s var(--ease), transform 0.85s var(--ease);
+}
+
+.anim-ready .hero__copy.is-active {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+/* Slow ambient drift on hero posters before video decodes */
+@keyframes zr-drift {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.06) translate3d(0, -1.2%, 0);
+  }
+  100% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+}
+
+.hero__video {
+  animation: zr-drift 26s ease-in-out infinite;
+}
+
+/* Card and image hover polish that only applies on pointer devices */
+@media (hover: hover) and (pointer: fine) {
+  .card-project__media a {
+    display: block;
+    height: 100%;
+  }
+
+  .card-project__media img {
+    will-change: transform;
+  }
+
+  .showreel__frame.is-playing .showreel__scrim {
+    opacity: 0.4;
+    transition: opacity 0.6s var(--ease);
+  }
+}
+
+/* Section entry for the CTA band */
+.anim-ready .cta-band__inner[data-reveal] {
+  transform: translateY(20px);
+}
+
+/* Reduced motion: no hidden states, no ambient movement, no smooth scroll */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .anim-ready [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+
+  .hero__video {
+    animation: none;
+    transform: none;
+  }
+
+  .hero__slide,
+  .hero__copy {
+    transition: none;
+  }
+
+  .hero__scroll-line {
+    animation: none;
+    opacity: 0.5;
+  }
+}

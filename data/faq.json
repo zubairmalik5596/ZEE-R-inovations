@@ -1,0 +1,102 @@
+{
+  "categories": [
+    { "id": "general", "label": "General Questions" },
+    { "id": "services", "label": "Services" },
+    { "id": "projects", "label": "Projects" },
+    { "id": "pricing", "label": "Pricing" },
+    { "id": "process", "label": "Process" },
+    { "id": "support", "label": "Support" }
+  ],
+  "items": [
+    {
+      "category": "general",
+      "question": "What does ZEE-R Innovations do?",
+      "answer": "We are a digital solutions studio. We design and build websites and web applications, develop custom business software, and support brands with digital marketing, SEO, advertising and graphic design. Most clients come to us for one project and stay for the rest once the first one ships."
+    },
+    {
+      "category": "general",
+      "question": "Who do you work with?",
+      "answer": "Small and mid-sized businesses, founders and marketing teams who need work done properly without building an in-house department. We work with clients across Pakistan and remotely with businesses abroad."
+    },
+    {
+      "category": "general",
+      "question": "How do we start working together?",
+      "answer": "Send a short message through the contact form or WhatsApp describing what you need. We will reply within 24 hours, ask a few clarifying questions, and suggest a call if the project looks like a fit."
+    },
+    {
+      "category": "services",
+      "question": "Can you handle both the website and the marketing?",
+      "answer": "Yes. Many clients start with a website and add SEO, content or paid campaigns afterwards. Because the same team built the site, the marketing work starts from a structure that is already search-ready and measurable."
+    },
+    {
+      "category": "services",
+      "question": "Do you build e-commerce stores?",
+      "answer": "We do. We build storefronts for businesses that need a focused, fast buying experience, including product catalogues, checkout flows and the analytics needed to see where customers drop off."
+    },
+    {
+      "category": "services",
+      "question": "Can you improve an existing website instead of replacing it?",
+      "answer": "Often, yes. If the foundation is sound, we can rebuild specific pages, improve speed and accessibility, fix technical SEO issues or redesign the interface without discarding what already works."
+    },
+    {
+      "category": "services",
+      "question": "Do you offer branding and logo design?",
+      "answer": "We do. Brand work covers positioning, logo and identity design, colour and type systems, and the guidelines your team needs to apply it consistently across web, print and social."
+    },
+    {
+      "category": "projects",
+      "question": "How long does a project take?",
+      "answer": "A focused marketing website typically takes three to five weeks. A larger site or web application usually runs six to twelve weeks. You receive a written timeline before work begins, and we flag risks early rather than at the deadline."
+    },
+    {
+      "category": "projects",
+      "question": "Will I see the design before development starts?",
+      "answer": "Yes. We agree the structure and visual direction first, then move into build. You get review points at each stage, so there are no surprises at the end."
+    },
+    {
+      "category": "projects",
+      "question": "Do you write the content for the website?",
+      "answer": "We can. We either work from your existing copy, edit it for clarity and search, or write it from scratch based on interviews with your team. Content is usually the slowest part of a project, so we start it early."
+    },
+    {
+      "category": "projects",
+      "question": "Who owns the finished website and source files?",
+      "answer": "You do, once the project is paid in full. That includes the design files, source code and any accounts created in your name. We do not hold your website hostage."
+    },
+    {
+      "category": "pricing",
+      "question": "How much does a website cost?",
+      "answer": "It depends on scope: the number of pages, whether content is written for you, and any custom functionality. We quote a fixed price after a short discovery conversation, so you are not guessing from an hourly rate."
+    },
+    {
+      "category": "pricing",
+      "question": "Do you take payments in instalments?",
+      "answer": "Yes. Most projects are split into a deposit to begin, a payment at design approval, and the balance on delivery. Larger projects can be split further across milestones."
+    },
+    {
+      "category": "pricing",
+      "question": "Are there ongoing costs after launch?",
+      "answer": "You will usually pay for hosting and a domain, and optionally for maintenance. We will tell you the expected monthly cost before you commit, and we do not hide fees inside a retainer."
+    },
+    {
+      "category": "process",
+      "question": "What do you need from me during the project?",
+      "answer": "A decision-maker who can give feedback, access to your existing brand assets and accounts, and timely answers to questions. Projects move fastest when feedback comes in one consolidated round rather than piece by piece."
+    },
+    {
+      "category": "process",
+      "question": "How do you communicate during a project?",
+      "answer": "Email and WhatsApp for day-to-day updates, with scheduled calls at key milestones. You always know what is in progress, what is waiting on you, and what comes next."
+    },
+    {
+      "category": "support",
+      "question": "What happens after the website launches?",
+      "answer": "We hand over documentation and access, then provide a support period to catch anything that surfaces in real use. After that, ongoing maintenance is optional and agreed in writing."
+    },
+    {
+      "category": "support",
+      "question": "Can you maintain the site and make updates later?",
+      "answer": "Yes. We offer ongoing support for content updates, security and performance checks, and new features. Many clients keep a small monthly arrangement for exactly this."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "note": "The blog is ready but empty on purpose — no fake articles. Add an object here, run npm run build, and the Insights section, article pages, sitemap entries and nav link appear automatically.",
+  "articles": []
+}

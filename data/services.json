@@ -1,0 +1,521 @@
+{
+  "note": "Add a service here and it appears on the Services page, the homepage (if featured) and gets its own detail page at /service/<slug>.html on the next build.",
+  "services": [
+    {
+      "id": "web-development",
+      "slug": "web-development",
+      "order": 1,
+      "title": "Web Development",
+      "category": "Development",
+      "icon": "bi-code-slash",
+      "featured": true,
+      "image": "assets/images/services/web-development.jpg",
+      "imageAlt": "Laptop on a dark desk showing a code editor, representing ZEE-R web development services",
+      "heroImage": "assets/images/services/web-development.jpg",
+      "heroAlt": "Web development workspace with a laptop and code editor in low light",
+      "shortDescription": "Fast, responsive, search-ready websites that present your business with clarity and turn visitors into enquiries.",
+      "introHeading": "Websites that earn attention — and hold it.",
+      "fullDescription": [
+        "Most business websites fail for the same reason: they describe the company instead of answering what the visitor came to find out. We start with the questions your customers actually ask, then build the structure, copy and interface around them.",
+        "The result is a site that loads quickly, works on every screen, reads clearly and is structured so search engines can understand it. It is documented and handed over properly, so you are never dependent on us for every small change."
+      ],
+      "offerings": [
+        { "title": "Custom business websites", "text": "A site built around your services, your sales process and the enquiries you actually want." },
+        { "title": "Corporate & multi-page sites", "text": "Clear information architecture for companies with several divisions, locations or audiences." },
+        { "title": "E-commerce storefronts", "text": "Product catalogues, checkout and order flows designed to reduce hesitation at the point of purchase." },
+        { "title": "Landing pages & campaigns", "text": "Focused pages for a launch, a promotion or a paid campaign, measured from the first click." },
+        { "title": "Web application interfaces", "text": "Front ends for dashboards, portals and internal tools that stay maintainable as they grow." },
+        { "title": "Performance & accessibility", "text": "Audits and fixes for live sites that are slow, hard to use or failing Core Web Vitals." }
+      ],
+      "features": [
+        "Responsive layouts tested on real devices",
+        "Core Web Vitals considered from the first build",
+        "Semantic HTML and accessible components",
+        "SEO-ready structure, metadata and sitemaps",
+        "Analytics and conversion tracking configured",
+        "Documented handover with full source files"
+      ],
+      "benefits": [
+        { "title": "Fewer lost enquiries", "text": "A clear structure and an obvious next step turn more visitors into conversations." },
+        { "title": "Lower cost of change", "text": "Reusable components and clean code mean updates take hours, not weeks." },
+        { "title": "Search visibility from day one", "text": "Technical foundations are correct before a single page of content is published." },
+        { "title": "Confidence on mobile", "text": "Most of your traffic arrives on a phone, so the mobile experience is designed first, not shrunk last." }
+      ],
+      "process": [
+        { "title": "Structure & content", "text": "We map the pages, the journey and the message before any visual design begins." },
+        { "title": "Interface design", "text": "Layouts are designed for your actual content, with review points where you can shape the direction." },
+        { "title": "Build & integrate", "text": "Front-end build, forms, analytics and any third-party tools are wired in and tested." },
+        { "title": "Test & launch", "text": "Cross-device testing, performance checks and a documented handover on launch day." }
+      ],
+      "relatedSlugs": ["software-development", "seo", "branding"],
+      "faqs": [
+        { "question": "How long does a website take to build?", "answer": "A focused business website usually takes three to five weeks. Larger sites with custom functionality typically run six to ten weeks. You get a written timeline before work starts." },
+        { "question": "Will the website be easy for my team to update?", "answer": "Yes. We either connect a content editor you are comfortable with, or provide a clearly documented content structure so updates are predictable. Training is part of the handover." },
+        { "question": "Can you work with our existing brand guidelines?", "answer": "Absolutely. If you already have a brand system, we build within it. If it is incomplete, we will flag the gaps and propose the smallest sensible fix." }
+      ],
+      "seo": {
+        "title": "Web Development Company | ZEE-R Innovations",
+        "description": "Custom website development for growing businesses: fast, responsive, search-ready websites built to turn visitors into enquiries.",
+        "primaryKeyword": "web development company",
+        "keywords": ["web development company", "website development services", "custom website development", "business website development", "professional website development"],
+        "ogImage": "assets/images/services/web-development.jpg"
+      },
+      "cta": {
+        "heading": "Need a website that does your business justice?",
+        "text": "Tell us what you sell, who you sell to and what is not working today. We will come back with a clear recommendation."
+      }
+    },
+    {
+      "id": "software-development",
+      "slug": "software-development",
+      "order": 2,
+      "title": "Custom Software Development",
+      "category": "Software",
+      "icon": "bi-window-stack",
+      "featured": true,
+      "image": "assets/images/services/software-development.jpg",
+      "imageAlt": "Layered glass panels lit with blue light, representing custom software architecture",
+      "heroImage": "assets/images/services/software-development.jpg",
+      "heroAlt": "Abstract layered architecture representing custom software development",
+      "shortDescription": "Web applications, internal tools and integrations built around the way your team already works.",
+      "introHeading": "Software shaped around how your business actually runs.",
+      "fullDescription": [
+        "Off-the-shelf tools force your team into someone else's process. Custom software does the opposite: it encodes the way you already operate, removes the manual steps that slow you down, and keeps one source of truth instead of five spreadsheets.",
+        "We build web applications for internal operations and customer-facing services, from booking systems and dashboards to portals and API integrations. Work is delivered in stages, so you see something usable early and can adjust before the scope hardens."
+      ],
+      "offerings": [
+        { "title": "Business web applications", "text": "Purpose-built tools for the processes that no off-the-shelf product handles well." },
+        { "title": "Internal dashboards", "text": "One screen for the numbers your team checks every morning, pulled from systems you already use." },
+        { "title": "Booking & scheduling systems", "text": "Availability, appointments, reminders and staff views, designed around your real calendar rules." },
+        { "title": "Customer portals", "text": "Secure areas where clients can track orders, download documents or manage their own details." },
+        { "title": "API & system integrations", "text": "Connect accounting, CRM, payment and messaging tools so data stops being re-typed." },
+        { "title": "Workflow automation", "text": "Replace repetitive admin with reliable rules, notifications and audit trails." }
+      ],
+      "features": [
+        "Role-based access and permissions",
+        "Validated forms and clear error handling",
+        "Responsive interface for desk and mobile use",
+        "Documented data model and API",
+        "Staged rollout with real user feedback",
+        "Maintenance and support options"
+      ],
+      "benefits": [
+        { "title": "Less manual admin", "text": "Repetitive steps move into the system, so your team spends time on work that needs a person." },
+        { "title": "One version of the truth", "text": "Shared data replaces conflicting files and messages, which makes decisions faster and safer." },
+        { "title": "Room to grow", "text": "The structure is documented and modular, so new features do not mean starting again." },
+        { "title": "You own it", "text": "Source code and accounts are handed over to you in full at the end of the project." }
+      ],
+      "process": [
+        { "title": "Map the workflow", "text": "We document how the process works today, including the exceptions nobody wrote down." },
+        { "title": "Prototype the core", "text": "The most important screen is built first so you can react to something real." },
+        { "title": "Build in increments", "text": "Features ship in reviewable stages, with your team testing as we go." },
+        { "title": "Deploy & train", "text": "We launch, train the people who will use it daily, and stay available through the settling-in period." }
+      ],
+      "relatedSlugs": ["web-development", "digital-marketing"],
+      "faqs": [
+        { "question": "Do we need a technical team to maintain custom software?", "answer": "No. We hand over documentation and can provide ongoing support. If you have an internal developer, we will work in a way that makes the handover straightforward." },
+        { "question": "Can it integrate with tools we already use?", "answer": "Usually. Most business platforms expose an API or a supported integration path. We confirm what is possible during discovery, before you commit to a build." },
+        { "question": "How do you handle data security?", "answer": "Access is role-based, sensitive actions are logged, and data is transmitted over HTTPS. For regulated data we agree the specific requirements in writing before development starts." }
+      ],
+      "seo": {
+        "title": "Custom Software Development Company | ZEE-R",
+        "description": "Custom software and web application development for businesses: dashboards, portals, booking systems and integrations built around your workflow.",
+        "primaryKeyword": "software development company",
+        "keywords": ["software development company", "custom software solutions", "web application development", "business management software", "custom web applications"],
+        "ogImage": "assets/images/services/software-development.jpg"
+      },
+      "cta": {
+        "heading": "Have a process that spreadsheets can no longer carry?",
+        "text": "Describe the workflow and where it breaks. We will tell you honestly whether custom software is the right answer."
+      }
+    },
+    {
+      "id": "digital-marketing",
+      "slug": "digital-marketing",
+      "order": 3,
+      "title": "Digital Marketing",
+      "category": "Growth",
+      "icon": "bi-graph-up-arrow",
+      "featured": true,
+      "image": "assets/images/services/digital-marketing.jpg",
+      "imageAlt": "Dark analytics workspace with blue data charts, representing digital marketing services",
+      "heroImage": "assets/images/services/digital-marketing.jpg",
+      "heroAlt": "Abstract dark dashboard visual representing digital marketing measurement",
+      "shortDescription": "Strategy, campaigns and reporting that connect marketing spend to enquiries you can actually count.",
+      "introHeading": "Marketing measured in outcomes, not impressions.",
+      "fullDescription": [
+        "Digital marketing only works when the measurement is honest. We start by defining what a good result looks like for your business, set up the tracking to see it, and then choose the channels that can realistically deliver it.",
+        "That usually means a mix of search, paid social and content, supported by landing pages that are built to convert rather than decorate. Every month you get a plain-language report: what ran, what it cost, what it produced and what we are changing next."
+      ],
+      "offerings": [
+        { "title": "Digital strategy", "text": "A documented plan covering audiences, channels, budget split and the numbers that define success." },
+        { "title": "Google Ads", "text": "Search and display campaigns built around commercial intent, with negative keywords and conversion tracking." },
+        { "title": "Meta & social advertising", "text": "Creative-led campaigns for awareness, lead generation and retargeting across Facebook and Instagram." },
+        { "title": "Content marketing", "text": "Useful articles, guides and landing copy that answer real questions and earn search visibility." },
+        { "title": "Email marketing", "text": "Welcome flows, newsletters and reactivation sequences that keep existing customers close." },
+        { "title": "Analytics & reporting", "text": "Clean tracking, dashboards and a monthly review written for humans, not for a spreadsheet." }
+      ],
+      "features": [
+        "Conversion tracking configured before launch",
+        "Audience and keyword research",
+        "Landing pages built for the campaign",
+        "Creative testing with clear hypotheses",
+        "Budget pacing and transparent spend",
+        "Monthly performance review"
+      ],
+      "benefits": [
+        { "title": "Spend with a reason", "text": "Every channel has a defined role and a number it is expected to move." },
+        { "title": "Faster learning", "text": "Small, structured tests replace expensive guesses about what your audience responds to." },
+        { "title": "A clear picture", "text": "One report shows cost, enquiries and the next decision, without vanity metrics." },
+        { "title": "Compounding assets", "text": "Content and landing pages keep working after the campaign budget pauses." }
+      ],
+      "process": [
+        { "title": "Audit & baseline", "text": "We review current traffic, tracking and spend, then record an honest starting point." },
+        { "title": "Strategy & setup", "text": "Channels, audiences, budget and measurement are agreed and configured." },
+        { "title": "Launch & test", "text": "Campaigns go live in controlled stages so problems are caught cheaply." },
+        { "title": "Optimise & report", "text": "We cut what underperforms, scale what works and explain the change each month." }
+      ],
+      "relatedSlugs": ["seo", "social-media", "branding"],
+      "faqs": [
+        { "question": "What budget do we need to start?", "answer": "It depends on the channel and how competitive your market is. We would rather start with a smaller, properly tracked budget than a large one we cannot measure. We will give you a realistic range during discovery." },
+        { "question": "How quickly will we see results?", "answer": "Paid campaigns can produce enquiries within days of launch. SEO and content usually take three to six months to build momentum. We set expectations per channel before starting." },
+        { "question": "Do you work with our existing marketing team?", "answer": "Often. We can run a single channel, support your team with strategy and reporting, or take the whole function. The arrangement is agreed in writing." }
+      ],
+      "seo": {
+        "title": "Digital Marketing Agency in Pakistan | ZEE-R Innovations",
+        "description": "Digital marketing services built on measurement: strategy, Google and social advertising, content and reporting that show what actually works.",
+        "primaryKeyword": "digital marketing agency",
+        "keywords": ["digital marketing agency", "digital marketing services", "online marketing services", "digital growth strategy", "business digital marketing"],
+        "ogImage": "assets/images/services/digital-marketing.jpg"
+      },
+      "cta": {
+        "heading": "Spending on marketing without a clear return?",
+        "text": "Let us audit what is running today and show you where the budget is working and where it is not."
+      }
+    },
+    {
+      "id": "seo",
+      "slug": "seo",
+      "order": 4,
+      "title": "Search Engine Optimization",
+      "category": "Growth",
+      "icon": "bi-search",
+      "featured": false,
+      "image": "assets/images/services/seo.jpg",
+      "imageAlt": "Cobalt blue magnifying glass over engraved bar lines, representing SEO services",
+      "heroImage": "assets/images/services/seo.jpg",
+      "heroAlt": "Abstract still life representing search engine optimization",
+      "shortDescription": "Technical SEO, on-page content and local search built on a site structure search engines can trust.",
+      "introHeading": "Be found by people already looking for what you sell.",
+      "fullDescription": [
+        "SEO is not a trick applied after launch. It is the result of a technically sound website, content that answers real questions and a structure that makes the important pages obvious to search engines.",
+        "We audit what is holding the site back, fix the technical issues first, then build content around genuine search intent. Progress is reported with the metrics that matter: impressions, rankings for the pages you care about, and the enquiries that follow."
+      ],
+      "offerings": [
+        { "title": "Technical SEO audit", "text": "Crawlability, indexing, page speed, mobile usability and structured data, reviewed and prioritised." },
+        { "title": "On-page optimization", "text": "Titles, headings, internal links and content structure aligned with what each page should rank for." },
+        { "title": "Keyword & intent mapping", "text": "One clear primary topic per page, so your pages stop competing with each other." },
+        { "title": "Local SEO", "text": "Location and service pages, consistent business details and local search foundations." },
+        { "title": "Content strategy", "text": "A publishing plan built from questions your customers actually ask before they buy." },
+        { "title": "Schema & structured data", "text": "Valid JSON-LD for your organisation, services and key pages, checked against Google's guidance." }
+      ],
+      "features": [
+        "Full crawl and index analysis",
+        "Core Web Vitals improvements",
+        "Metadata and heading hierarchy",
+        "Internal linking plan",
+        "XML sitemap and robots.txt",
+        "Monthly visibility reporting"
+      ],
+      "benefits": [
+        { "title": "Traffic that compounds", "text": "Pages that rank keep bringing visitors without paying for every click." },
+        { "title": "Better-qualified visitors", "text": "Search traffic arrives with intent, which usually means shorter sales conversations." },
+        { "title": "Less dependence on ads", "text": "A stronger organic base gives you room to negotiate your paid budget." },
+        { "title": "A site that stays healthy", "text": "Technical fixes are documented, so the same problems do not quietly return." }
+      ],
+      "process": [
+        { "title": "Audit", "text": "We review the site as a search engine sees it, not as the homepage looks." },
+        { "title": "Prioritise", "text": "Issues are ranked by likely impact and effort, with a written plan you can approve." },
+        { "title": "Implement", "text": "Technical fixes, content and internal links are shipped in a controlled sequence." },
+        { "title": "Measure", "text": "We track impressions, positions and conversions, and adjust the plan each month." }
+      ],
+      "relatedSlugs": ["web-development", "digital-marketing"],
+      "faqs": [
+        { "question": "How long before SEO shows results?", "answer": "Technical fixes can help within weeks, but meaningful ranking movement usually takes three to six months, depending on competition and how much content already exists. Anyone promising faster should be treated with caution." },
+        { "question": "Do you guarantee first-page rankings?", "answer": "No, and nobody credible can. Search results depend on factors outside any agency's control. What we can guarantee is a technically sound site, a clear content plan and honest reporting." },
+        { "question": "Is SEO worth it for a small business?", "answer": "Often yes, especially for local and service searches where intent is high and competition is limited. We will tell you if paid channels are the better first investment." }
+      ],
+      "seo": {
+        "title": "SEO Services & Technical SEO | ZEE-R Innovations",
+        "description": "Search engine optimization services covering technical SEO, on-page content, local search and structured data, built on a solid website foundation.",
+        "primaryKeyword": "SEO services",
+        "keywords": ["SEO services", "search engine optimization", "technical SEO", "on page SEO", "local SEO", "website SEO optimization"],
+        "ogImage": "assets/images/services/seo.jpg"
+      },
+      "cta": {
+        "heading": "Not showing up when customers search?",
+        "text": "We will review your site the way a search engine sees it and tell you what is actually worth fixing first."
+      }
+    },
+    {
+      "id": "branding",
+      "slug": "branding",
+      "order": 5,
+      "title": "Branding & Graphic Design",
+      "category": "Creative",
+      "icon": "bi-vector-pen",
+      "featured": false,
+      "image": "assets/images/services/branding.jpg",
+      "imageAlt": "Brand identity stationery flat lay on a black surface with blue accent lighting",
+      "heroImage": "assets/images/services/branding.jpg",
+      "heroAlt": "Premium brand stationery and identity design flat lay",
+      "shortDescription": "Identity systems and graphic design that make a business look as considered as the work it delivers.",
+      "introHeading": "A brand that looks like the quality of your work.",
+      "fullDescription": [
+        "A brand is not a logo. It is the sum of how your business looks, sounds and behaves across every place a customer meets it. When those pieces disagree, trust drops — even if each piece is attractive on its own.",
+        "We define the positioning first, then design the identity around it: logo, colour, type, imagery and the rules that keep it consistent. You receive the files your team needs and the guidance to use them without guessing."
+      ],
+      "offerings": [
+        { "title": "Brand strategy", "text": "Positioning, audience and messaging defined in one short document your team can actually use." },
+        { "title": "Logo & identity design", "text": "A primary mark, supporting variations and the reasoning behind each decision." },
+        { "title": "Visual systems", "text": "Colour, typography, layout and image direction that work together across formats." },
+        { "title": "Brand guidelines", "text": "Clear rules for applying the identity on web, print, packaging and social." },
+        { "title": "Print & packaging", "text": "Business cards, stationery, menus, labels and signage prepared for production." },
+        { "title": "Social templates", "text": "Editable layouts so your team can publish consistent content without a designer." }
+      ],
+      "features": [
+        "Discovery and positioning workshop",
+        "Primary logo and responsive variants",
+        "Colour palette with accessible contrast",
+        "Type scale and layout principles",
+        "Export pack for print and digital",
+        "Usage guidelines document"
+      ],
+      "benefits": [
+        { "title": "Instant recognition", "text": "A consistent identity makes your business easier to remember and easier to recommend." },
+        { "title": "Faster content production", "text": "Templates and rules remove the blank-page problem for everyday posts and documents." },
+        { "title": "Stronger first impressions", "text": "Polished presentation supports the price you want to charge." },
+        { "title": "One direction", "text": "Your website, social and print stop looking like three different companies." }
+      ],
+      "process": [
+        { "title": "Discover", "text": "We ask about your customers, competitors and the impression you want to leave." },
+        { "title": "Define", "text": "Positioning and messaging are agreed before visual exploration begins." },
+        { "title": "Design", "text": "Two considered directions, then refinement of the one that fits your business." },
+        { "title": "Document", "text": "Files, templates and guidelines are packaged and handed over with a walkthrough." }
+      ],
+      "relatedSlugs": ["social-media", "web-development"],
+      "faqs": [
+        { "question": "Can you refresh our brand without starting over?", "answer": "Yes. Many projects are evolutions rather than replacements: keeping the equity in what customers already recognise while fixing inconsistency, weak typography or an identity that does not work on screen." },
+        { "question": "What do we receive at the end?", "answer": "Source files, exported formats for web and print, a colour and type reference, and a guidelines document covering the most common applications." },
+        { "question": "Do you design for print as well as digital?", "answer": "Yes. Print work is prepared to the printer's specification, including bleed, colour profile and export settings." }
+      ],
+      "seo": {
+        "title": "Branding & Graphic Design Services | ZEE-R Innovations",
+        "description": "Brand identity design, logo design and graphic design services: positioning, visual systems and guidelines that keep your brand consistent.",
+        "primaryKeyword": "branding services",
+        "keywords": ["branding services", "graphic design services", "brand identity design", "logo design", "social media design"],
+        "ogImage": "assets/images/services/branding.jpg"
+      },
+      "cta": {
+        "heading": "Does your brand still look like where you started?",
+        "text": "We can evolve what you have or build a complete identity from the positioning up. Both start with a conversation."
+      }
+    },
+    {
+      "id": "social-media",
+      "slug": "social-media",
+      "order": 6,
+      "title": "Social Media & Advertising",
+      "category": "Creative",
+      "icon": "bi-megaphone",
+      "featured": false,
+      "image": "assets/images/services/social-media.jpg",
+      "imageAlt": "Smartphone on a dark reflective surface showing an abstract social feed layout",
+      "heroImage": "assets/images/services/social-media.jpg",
+      "heroAlt": "Social media content production setup with a smartphone and ring light",
+      "shortDescription": "Content, community and paid social that look intentional and can be traced back to real enquiries.",
+      "introHeading": "Content and campaigns that look intentional.",
+      "fullDescription": [
+        "Most social accounts are busy without being effective. Posting daily is not a strategy. We start with what you want the audience to do, then build a content rhythm and a paid layer that support it.",
+        "That means a monthly plan, design that matches your brand, copy written in your voice, and paid campaigns with clear objectives. Reporting connects the activity to profile visits, messages, leads and sales — not just likes."
+      ],
+      "offerings": [
+        { "title": "Social strategy", "text": "Channel selection, content pillars and a publishing rhythm you can sustain." },
+        { "title": "Content production", "text": "Graphics, short-form video edits and copy prepared in monthly batches." },
+        { "title": "Paid social campaigns", "text": "Objective-led advertising on Meta and other platforms, with proper conversion tracking." },
+        { "title": "Community management", "text": "Replies and messages handled with a tone that matches your brand." },
+        { "title": "Creative direction", "text": "A consistent visual language for every post, story and reel." },
+        { "title": "Social media posting & scheduling", "text": "A planned calendar published on time across Facebook, Instagram, TikTok and LinkedIn." },
+        { "title": "Content adding & captions", "text": "Your photos, product shots and updates turned into finished posts, with captions, hashtags and a clear call to action." },
+        { "title": "Banner & thumbnail design", "text": "Profile banners, cover images, thumbnails and story graphics, sized correctly for each platform." },
+        { "title": "Brand promotion", "text": "Launch, seasonal and awareness pushes built around one clear offer instead of random boosting." },
+        { "title": "Performance reporting", "text": "Monthly analysis of reach, engagement, leads and what to change next." }
+      ],
+      "features": [
+        "Monthly content calendar",
+        "Brand-consistent design templates",
+        "Copywriting in your brand voice",
+        "Campaign setup and audience testing",
+        "Comment and message handling",
+        "Clear monthly reporting"
+      ],
+      "benefits": [
+        { "title": "Consistency without chaos", "text": "A planned calendar replaces last-minute posting and inconsistent visuals." },
+        { "title": "Content that fits the brand", "text": "Every post reinforces the same identity, so recognition builds over time." },
+        { "title": "Paid and organic aligned", "text": "Campaigns amplify content that is already performing, instead of fighting it." },
+        { "title": "Decisions based on data", "text": "You see which formats and messages produce enquiries, not just attention." }
+      ],
+      "process": [
+        { "title": "Audit", "text": "We review current accounts, competitors and what your audience responds to." },
+        { "title": "Plan", "text": "Content pillars, formats and a realistic posting schedule are agreed." },
+        { "title": "Produce", "text": "Content is designed, written and scheduled in monthly batches for approval." },
+        { "title": "Publish & learn", "text": "We publish, moderate, advertise and report on what to do more of." }
+      ],
+      "relatedSlugs": ["digital-marketing", "branding"],
+      "faqs": [
+        { "question": "Do you create the content or do we?", "answer": "Either. Some clients supply raw photos and product information and we handle design and copy. Others prefer a full production arrangement. We agree the split before the first month." },
+        { "question": "How many posts per month?", "answer": "It depends on the platform and your capacity to supply material. A typical plan is twelve to twenty pieces per month across the channels that matter, rather than the same post copied everywhere." },
+        { "question": "Can you run ads without organic content?", "answer": "Yes, but results are usually better together. Paid campaigns give content reach; consistent organic content makes the paid message feel familiar." }
+      ],
+      "seo": {
+        "title": "Social Media Marketing & Advertising | ZEE-R Innovations",
+        "description": "Social media marketing and digital advertising services: strategy, content production, paid campaigns and reporting you can act on.",
+        "primaryKeyword": "social media marketing",
+        "keywords": ["social media marketing", "social media advertising", "digital advertising agency", "online advertising services", "business advertising solutions"],
+        "ogImage": "assets/images/services/social-media.jpg"
+      },
+      "cta": {
+        "heading": "Want social media that supports the business?",
+        "text": "We will look at your accounts and tell you what to keep, what to stop and what to try next."
+      }
+    },
+    {
+      "id": "paid-ads",
+      "slug": "paid-ads",
+      "order": 7,
+      "title": "Meta & WhatsApp Ads",
+      "category": "Growth",
+      "icon": "bi-badge-ad",
+      "featured": false,
+      "image": "assets/images/services/digital-marketing.jpg",
+      "imageAlt": "Dark analytics workspace with blue data charts, representing paid social advertising",
+      "heroImage": "assets/images/services/digital-marketing.jpg",
+      "heroAlt": "Abstract dark dashboard representing Meta and WhatsApp advertising measurement",
+      "shortDescription": "Paid campaigns on Facebook and Instagram plus click-to-WhatsApp ads, built around one objective: enquiries you can count.",
+      "introHeading": "Ads that start conversations, not just impressions.",
+      "fullDescription": [
+        "Paid social works when the creative, the audience and the destination agree with each other. We set the objective first — a message, a call, a form or a sale — then build the campaign backwards from it, with tracking in place before a single rupee is spent.",
+        "For most local businesses the fastest route is Meta and WhatsApp together: a Facebook or Instagram campaign that opens a WhatsApp chat with the offer already written. You get the conversation in your inbox, and we report on what it cost per enquiry instead of what it cost per thousand views."
+      ],
+      "offerings": [
+        { "title": "Meta ads (Facebook & Instagram)", "text": "Objective-led campaigns for messages, leads, traffic and sales, with the right campaign type for each goal." },
+        { "title": "WhatsApp click-to-chat ads", "text": "Ads that open a WhatsApp chat with a prepared first message, so enquiries arrive ready to answer." },
+        { "title": "Paid socials & retargeting", "text": "Reach people who already visited your site, watched your video or messaged before, instead of paying for cold traffic twice." },
+        { "title": "Ad creatives & copy", "text": "Static designs, short video edits and the wording that makes someone stop scrolling." },
+        { "title": "Lead forms & instant forms", "text": "Native forms that capture name and phone number without sending the customer to a slow page." },
+        { "title": "Budget pacing & reporting", "text": "Daily spend control, honest cost-per-result reporting and a written note on what changes next." }
+      ],
+      "features": [
+        "Pixel and conversion tracking before launch",
+        "Audience and interest research",
+        "Multiple creatives tested per campaign",
+        "WhatsApp Business profile and reply flow prepared",
+        "Weekly spend and performance review",
+        "Transparent cost per enquiry or order"
+      ],
+      "benefits": [
+        { "title": "Enquiries, not vanity metrics", "text": "Every campaign is judged on messages, leads or sales — the numbers you can act on." },
+        { "title": "One channel, no leakage", "text": "The ad, the offer and the WhatsApp reply are written together, so the conversation starts well." },
+        { "title": "Small budget, real data", "text": "We start with a controlled spend so decisions are based on evidence rather than opinion." },
+        { "title": "Creative that gets tested", "text": "Several angles run at once; the winners are scaled and the rest are switched off." }
+      ],
+      "process": [
+        { "title": "Objective & offer", "text": "We agree what counts as a result and what the offer is before touching campaign settings." },
+        { "title": "Tracking & setup", "text": "Pixel, WhatsApp Business, audiences and campaign structure are configured and checked." },
+        { "title": "Launch & test", "text": "Creatives and audiences go live in a controlled budget, with daily monitoring at the start." },
+        { "title": "Scale & report", "text": "What works gets more budget; what does not is cut, and you get the numbers behind both." }
+      ],
+      "relatedSlugs": ["social-media", "digital-marketing", "video-editing"],
+      "faqs": [
+        { "question": "How much budget do I need for Meta ads?", "answer": "Enough to test two or three creatives for at least a week. For most small businesses that is a modest daily budget, and we would rather run a small, properly tracked test than a large campaign we cannot measure. The exact range is agreed before launch." },
+        { "question": "Do WhatsApp ads need a separate business account?", "answer": "Yes. Click-to-WhatsApp ads run against a WhatsApp Business profile. We help set that up, write the first reply message and connect it to the ad so the customer lands in the right conversation." },
+        { "question": "Who creates the ad designs?", "answer": "We do. Creative, edits and copy are included in the campaign work, and if you already have brand assets we build inside them so the ads match the rest of your marketing." }
+      ],
+      "seo": {
+        "title": "Meta Ads & WhatsApp Ads Management | ZEE-R Innovations",
+        "description": "Meta and WhatsApp advertising management: Facebook and Instagram campaigns, click-to-chat ads, retargeting, creatives and honest cost-per-enquiry reporting.",
+        "primaryKeyword": "meta ads management",
+        "keywords": ["meta ads management", "facebook ads agency", "instagram ads", "whatsapp ads", "paid social advertising"],
+        "ogImage": "assets/images/services/digital-marketing.jpg"
+      },
+      "cta": {
+        "heading": "Want enquiries from ads instead of just clicks?",
+        "text": "Send us the offer you want to promote and we will come back with a campaign plan and a realistic budget."
+      }
+    },
+    {
+      "id": "video-editing",
+      "slug": "video-editing",
+      "order": 8,
+      "title": "Video Editing",
+      "category": "Creative",
+      "icon": "bi-camera-video",
+      "featured": false,
+      "image": "assets/images/services/video-editing.jpg",
+      "imageAlt": "Dark video editing workspace with a colour-graded timeline on a monitor",
+      "heroImage": "assets/images/services/video-editing.jpg",
+      "heroAlt": "Video editing suite with a timeline and colour-graded footage",
+      "shortDescription": "Reels, shorts and long-form edits with subtitles, motion graphics and thumbnails that earn the click.",
+      "introHeading": "Footage is raw material. The edit is the message.",
+      "fullDescription": [
+        "Most businesses already have the footage — a phone full of product clips, event recordings, customer reactions. What they do not have is a finished video that holds attention for the first three seconds and makes one point clearly.",
+        "We edit for the platform it will run on: vertical and fast for reels and shorts, slower and structured for YouTube, tighter and captioned for ads. Every delivery includes the format sizes you actually need, plus a thumbnail designed to match the video rather than a random still."
+      ],
+      "offerings": [
+        { "title": "Reels & shorts editing", "text": "Vertical edits with pacing, hooks, captions and a clean end card." },
+        { "title": "Long-form video editing", "text": "YouTube and explainer videos cut for retention, with chapters, b-roll and sound balancing." },
+        { "title": "Subtitles & captions", "text": "Accurate on-screen captions, because most people watch with the sound off." },
+        { "title": "Motion graphics & titles", "text": "Lower thirds, animated text, logo stings and simple 2D animation where it helps the message." },
+        { "title": "Thumbnail design", "text": "Thumbnails built around one readable idea at phone size, not a collage of everything." },
+        { "title": "Ad & product videos", "text": "Short, offer-led cuts for Meta, WhatsApp and TikTok campaigns." }
+      ],
+      "features": [
+        "Colour correction and audio cleanup",
+        "Branded captions and titles",
+        "Hook-first structure for the first three seconds",
+        "Multi-format exports (9:16, 1:1, 16:9)",
+        "Thumbnail and cover image included",
+        "Two rounds of revisions per edit"
+      ],
+      "benefits": [
+        { "title": "More watch time", "text": "A clear hook and tighter pacing keep viewers past the point where they normally scroll." },
+        { "title": "Consistent output", "text": "One editing style across every video makes the account feel like a single brand." },
+        { "title": "Ready for every platform", "text": "You receive each aspect ratio and length you need, instead of re-cutting the same file." },
+        { "title": "Less wasted footage", "text": "Existing clips are organised into a library that can be reused for months of content." }
+      ],
+      "process": [
+        { "title": "Brief & footage", "text": "You share the raw clips, the goal and the platform; we agree the format and length." },
+        { "title": "Rough cut", "text": "The story is assembled first — order, pacing and the hook — before any polish." },
+        { "title": "Polish", "text": "Colour, sound, captions, graphics and the thumbnail are finished to a consistent look." },
+        { "title": "Deliver & revise", "text": "You review the cut, request changes in one round, and receive the final exports with thumbnails." }
+      ],
+      "relatedSlugs": ["social-media", "paid-ads", "branding"],
+      "faqs": [
+        { "question": "Do I need to send a finished script?", "answer": "No. A rough idea, the goal of the video and the raw footage are enough to start. If you want a script or a shot list, we can prepare one before you record." },
+        { "question": "How long does an edit take?", "answer": "A short reel or ad cut is usually two to three working days once the footage is received. Longer videos depend on length and the amount of graphics, and you get a date before we begin." },
+        { "question": "What files do you need from me?", "answer": "Original clips and photos where possible, plus your logo and any brand colours or fonts. Phone footage is fine — we clean up audio and colour as part of the edit." }
+      ],
+      "seo": {
+        "title": "Video Editing & Thumbnail Design | ZEE-R Innovations",
+        "description": "Video editing services for reels, shorts, YouTube and ads, with subtitles, motion graphics, thumbnails and platform-ready exports.",
+        "primaryKeyword": "video editing services",
+        "keywords": ["video editing services", "reels editing", "youtube video editing", "thumbnail design", "social media video editing"],
+        "ogImage": "assets/images/services/video-editing.jpg"
+      },
+      "cta": {
+        "heading": "Have footage sitting unused on a phone?",
+        "text": "Send us a few clips and tell us where they will be posted. We will show you what the edit could look like."
+      }
+    }
+  ]
+}

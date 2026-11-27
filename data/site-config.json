@@ -1,0 +1,143 @@
+{
+  "brand": {
+    "name": "ZEE-R Innovations",
+    "shortName": "ZEE-R",
+    "tagline": "Built on Identity. Driven by Innovation.",
+    "description": "A digital solutions studio building websites, custom software, brands and growth campaigns for ambitious businesses.",
+    "logoPath": "assets/images/brand/logo.svg",
+    "faviconPath": "assets/images/brand/favicon.svg"
+  },
+  "site": {
+    "siteUrl": "https://www.zeerinnovations.com",
+    "language": "en",
+    "locale": "en_US",
+    "defaultTitle": "ZEE-R Innovations | Web Development, Software & Digital Marketing",
+    "defaultDescription": "ZEE-R Innovations delivers professional web development, software solutions, digital marketing, advertising, SEO, branding, and creative services to help businesses grow digitally.",
+    "defaultOgImage": "assets/images/og/og-image.png",
+    "themeColor": "#050507",
+    "areaServed": "Pakistan",
+    "twitterHandle": "",
+    "note": "Set siteUrl to your live domain before deploying. It drives every canonical URL, the sitemap and structured data."
+  },
+  "contact": {
+    "email": "zubairmalik5596@gmail.com",
+    "phone": "+92 322 9805596",
+    "phoneHref": "+923229805596",
+    "whatsappNumber": "923229805596",
+    "whatsappMessage": "Hello ZEE-R Innovations, I would like to discuss a project.",
+    "location": "Pakistan",
+    "locationNote": "Working with clients across Pakistan and internationally.",
+    "hours": "Monday – Saturday, 10:00 – 19:00 (PKT)",
+    "responseTime": "We reply to every enquiry within 24 hours."
+  },
+  "social": [
+    { "name": "Instagram", "icon": "bi-instagram", "url": "https://www.instagram.com/" },
+    { "name": "Facebook", "icon": "bi-facebook", "url": "https://www.facebook.com/" },
+    { "name": "LinkedIn", "icon": "bi-linkedin", "url": "https://www.linkedin.com/" },
+    { "name": "TikTok", "icon": "bi-tiktok", "url": "https://www.tiktok.com/" },
+    { "name": "YouTube", "icon": "bi-youtube", "url": "https://www.youtube.com/" }
+  ],
+  "founder": {
+    "name": "Zubair Malik",
+    "role": "Founder & Lead Developer",
+    "image": "assets/images/about/founder.jpg",
+    "imageAlt": "Portrait of Zubair Malik, founder of ZEE-R Innovations",
+    "bio": "Zubair Malik founded ZEE-R Innovations to give growing businesses the kind of digital work usually reserved for larger companies: considered design, solid engineering and marketing that answers to real numbers. He works directly with clients from the first conversation through to launch, and stays involved long after.",
+    "shortBio": "Founder of ZEE-R Innovations. Works across web development, custom software and digital marketing, leading projects from strategy through delivery.",
+    "linkedin": "https://www.linkedin.com/",
+    "note": "Replace the biography and LinkedIn URL with verified details before publishing."
+  },
+  "nav": [
+    { "label": "Home", "href": "index.html", "key": "home" },
+    { "label": "About", "href": "about.html", "key": "about" },
+    { "label": "Services", "href": "services.html", "key": "services" },
+    { "label": "Projects", "href": "projects.html", "key": "projects" },
+    { "label": "FAQ", "href": "faq.html", "key": "faq" },
+    { "label": "Contact", "href": "contact.html", "key": "contact" }
+  ],
+  "hero": {
+    "slides": [
+      {
+        "eyebrow": "Digital Solutions Studio",
+        "heading": "Turning Ideas Into Digital Experiences.",
+        "accent": "Digital Experiences.",
+        "description": "We create meaningful digital solutions that help businesses grow, connect, and move forward.",
+        "video": "assets/videos/hero-1.mp4",
+        "poster": "assets/images/hero/hero-1.jpg",
+        "primaryCta": { "label": "Explore Our Work", "href": "projects.html" },
+        "secondaryCta": { "label": "Let's Discuss Your Project", "href": "contact.html" }
+      },
+      {
+        "eyebrow": "Web & Software Engineering",
+        "heading": "Built to Hold Up Under Real Use.",
+        "accent": "Real Use.",
+        "description": "From custom websites to the software your team runs on every day, we build for speed, clarity and the way work actually happens.",
+        "video": "assets/videos/hero-2.mp4",
+        "poster": "assets/images/hero/hero-2.jpg",
+        "primaryCta": { "label": "Explore Our Services", "href": "services.html" },
+        "secondaryCta": { "label": "Start a Conversation", "href": "contact.html" }
+      },
+      {
+        "eyebrow": "Brand, Content & Growth",
+        "heading": "A Brand People Remember. Growth You Can Measure.",
+        "accent": "Growth You Can Measure.",
+        "description": "Identity, content and campaigns built around one clear strategy, so every touchpoint moves your business in the same direction.",
+        "video": "assets/videos/hero-3.mp4",
+        "poster": "assets/images/hero/hero-3.jpg",
+        "primaryCta": { "label": "View Our Services", "href": "services.html" },
+        "secondaryCta": { "label": "Book a Consultation", "href": "contact.html" }
+      }
+    ],
+    "slideDuration": 8000
+  },
+  "showreel": {
+    "eyebrow": "Inside the studio",
+    "heading": "The Work Behind the Work.",
+    "description": "Strategy sessions, design reviews, late-stage testing and the small decisions that make a product feel finished. This is where your project takes shape.",
+    "video": "assets/videos/company-showreel.mp4",
+    "poster": "assets/images/video/company-showreel-poster.jpg",
+    "caption": "Company showreel — replace this file with your own footage."
+  },
+  "process": [
+    { "number": "01", "title": "Discovery", "icon": "bi-compass", "description": "We start with your goals, your customers and the constraints you are working within. No assumptions, no templates." },
+    { "number": "02", "title": "Planning", "icon": "bi-diagram-3", "description": "Scope, structure, technology and timeline are agreed in writing, so everyone knows what is being built and why." },
+    { "number": "03", "title": "Design & Development", "icon": "bi-pen", "description": "Interface design and engineering move together, with review points where you can see and shape the work." },
+    { "number": "04", "title": "Testing & Refinement", "icon": "bi-bug", "description": "We test on real devices, check accessibility and performance, and fix what matters before anyone else sees it." },
+    { "number": "05", "title": "Delivery & Support", "icon": "bi-rocket-takeoff", "description": "Launch, handover and documentation — followed by support on the terms we agreed at the start." }
+  ],
+  "values": [
+    { "title": "Clarity over noise", "icon": "bi-bullseye", "description": "Good digital work is easy to use. We remove what does not serve the goal." },
+    { "title": "Craft in the details", "icon": "bi-bounding-box", "description": "Spacing, wording, loading states, edge cases. The details are the product." },
+    { "title": "Honest communication", "icon": "bi-chat-square-text", "description": "Real timelines, plain language and a straight answer when something changes." },
+    { "title": "Built to last", "icon": "bi-shield-check", "description": "Clean structure and documented decisions, so the work can grow after launch." }
+  ],
+  "capabilities": [
+    { "label": "Front-end engineering", "icon": "bi-code-slash" },
+    { "label": "Web applications", "icon": "bi-window-stack" },
+    { "label": "E-commerce", "icon": "bi-bag" },
+    { "label": "Brand identity", "icon": "bi-vector-pen" },
+    { "label": "Technical SEO", "icon": "bi-graph-up-arrow" },
+    { "label": "Paid media", "icon": "bi-megaphone" },
+    { "label": "Content design", "icon": "bi-type" },
+    { "label": "Analytics", "icon": "bi-bar-chart" }
+  ],
+  "contactSubjects": [
+    "New project enquiry",
+    "Website development",
+    "Custom software",
+    "Digital marketing",
+    "SEO",
+    "Branding & design",
+    "Something else"
+  ],
+  "footer": {
+    "description": "A digital solutions studio for businesses that want their website, software and brand to work as hard as they do.",
+    "copyright": "ZEE-R Innovations. All rights reserved.",
+    "legalNote": "Statistics, projects and testimonials on this website are editable demonstration content."
+  },
+  "sampleContent": {
+    "statistics": true,
+    "projects": false,
+    "testimonials": true
+  }
+}
