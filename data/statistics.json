@@ -1,9 +1,0 @@
-{
-  "note": "Sample figures. Replace with verified company statistics, then set sampleContent.statistics to false in site-config.json.",
-  "stats": [
-    { "value": 120, "suffix": "+", "label": "Happy Clients", "description": "Businesses supported since day one" },
-    { "value": 180, "suffix": "+", "label": "Completed Projects", "description": "Websites, platforms and campaigns" },
-    { "value": 98, "suffix": "%", "label": "Client Satisfaction", "description": "Based on post-project feedback" },
-    { "value": 6, "suffix": "+", "label": "Years of Experience", "description": "Building for the web" }
-  ]
-}
