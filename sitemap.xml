@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://zeerinovation.vercel.app/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://zeerinovation.vercel.app/assets/images/about/founder.jpg</image:loc>
+      <image:title>Zubair Malik — Founder &amp; CEO, ZEE-R Innovations</image:title>
+      <image:caption>ZEE-R Innovations is a digital studio founded by Zubair Malik (Zee): web development, custom software, branding, SEO and digital marketing.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://zeerinovation.vercel.app/assets/images/founder/zubair-malik-zee-r-innovations-career-expo.webp</image:loc>
+      <image:title>Zubair Malik, founder of ZEE-R Innovations, in a navy blazer at a career expo in Pakistan</image:title>
+      <image:caption>At a career expo in Pakistan</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://zeerinovation.vercel.app/assets/images/founder/zubair-malik-zee-r-innovations-tech-expo.webp</image:loc>
+      <image:title>Zubair Malik, founder and CEO of ZEE-R Innovations, at a technology expo in Pakistan</image:title>
+      <image:caption>Technology expo — exhibition floor</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://zeerinovation.vercel.app/assets/images/founder/zubair-malik-aptech-vision-expo.webp</image:loc>
+      <image:title>Photo collage from the Aptech Vision career expo attended by Zubair Malik of ZEE-R Innovations, including his event badge and the exhibition hall</image:title>
+      <image:caption>Aptech Vision expo — badge, hall and moments</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://zeerinovation.vercel.app/assets/images/founder/zubair-malik-zee-r-innovations-working-session.webp</image:loc>
+      <image:title>Zubair Malik of ZEE-R Innovations during an evening working session over coffee</image:title>
+      <image:caption>An evening working session</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://zeerinovation.vercel.app/assets/images/founder/zubair-malik-zee-r-innovations-traditional-wear.webp</image:loc>
+      <image:title>Zubair Malik, founder of ZEE-R Innovations, in traditional shalwar kameez at a shopping mall</image:title>
+      <image:caption>Away from the desk — traditional wear</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://zeerinovation.vercel.app/assets/images/founder/zee-r-innovations-team-networking-event.webp</image:loc>
+      <image:title>Zubair Malik and colleagues at a networking event for ZEE-R Innovations in Pakistan</image:title>
+      <image:caption>Colleagues and friends at a networking event</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://zeerinovation.vercel.app/assets/images/brand/icon-source.webp</image:loc>
+      <image:title>The ZEE-R brand mark: a brushed chrome R crossed by red light</image:title>
+      <image:caption>The ZEE-R mark — brushed chrome and red light</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://zeerinovation.vercel.app/assets/images/about/studio.jpg</image:loc>
+      <image:title>The ZEE-R studio interior at night with a dark meeting table and blue lighting</image:title>
+      <image:caption>The studio at night — where projects are reviewed</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://zeerinovation.vercel.app/assets/images/hero/hero-3.jpg</image:loc>
+      <image:title>A ZEE-R workstation with two monitors lit in blue in a dark studio</image:title>
+      <image:caption>The workstation behind client builds</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://zeerinovation.vercel.app/assets/images/founder/workspace.jpg</image:loc>
+      <image:title>A development workstation with code on screen, a notebook and headphones</image:title>
+      <image:caption>A working setup during a build cycle</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/services.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/projects.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/contact.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/about.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/author/zubair-malik.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/faq.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/service/web-development.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/service/software-development.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/service/digital-marketing.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/service/seo.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/service/branding.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/service/social-media.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/service/paid-ads.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/service/video-editing.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/project/market-link.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/project/smart-society.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://zeerinovation.vercel.app/project/buyzeno.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

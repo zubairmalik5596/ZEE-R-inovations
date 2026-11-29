@@ -1,0 +1,217 @@
+{
+  "brand": {
+    "name": "ZEE-R Innovations",
+    "shortName": "ZEE-R",
+    "tagline": "Built on Identity. Driven by Innovation.",
+    "introTagline": "Turning Ideas Into Digital Reality",
+    "description": "A digital solutions studio building websites, custom software, brands and growth campaigns for ambitious businesses.",
+    "logoPath": "assets/images/brand/brand-mark.png",
+    "faviconPath": "favicon.ico"
+  },
+  "site": {
+    "siteUrl": "https://zeerinovation.vercel.app",
+    "language": "en",
+    "locale": "en_US",
+    "defaultTitle": "ZEE-R Innovations | Web Development, Software & Digital Marketing",
+    "defaultDescription": "ZEE-R Innovations is a digital studio founded by Zubair Malik (Zee): web development, custom software, branding, SEO and digital marketing.",
+    "defaultOgImage": "assets/images/og/og-image.png",
+    "themeColor": "#050507",
+    "areaServed": "Pakistan",
+    "twitterHandle": "",
+    "note": "Set siteUrl to your live domain before deploying. It drives every canonical URL, the sitemap and structured data."
+  },
+  "contact": {
+    "email": "zubairmalik5596@gmail.com",
+    "phone": "+92 322 9805596",
+    "phoneHref": "+923229805596",
+    "whatsappNumber": "923229805596",
+    "whatsappMessage": "Hello ZEE-R Innovations, I would like to discuss a project.",
+    "location": "Pakistan",
+    "locationNote": "Working with clients across Pakistan and internationally.",
+    "hours": "Monday – Saturday, 10:00 – 19:00 (PKT)",
+    "responseTime": "We reply to every enquiry within 24 hours."
+  },
+  "social": [
+    { "name": "Instagram", "icon": "bi-instagram", "url": "https://www.instagram.com/" },
+    { "name": "Facebook", "icon": "bi-facebook", "url": "https://www.facebook.com/" },
+    { "name": "LinkedIn", "icon": "bi-linkedin", "url": "https://www.linkedin.com/" },
+    { "name": "TikTok", "icon": "bi-tiktok", "url": "https://www.tiktok.com/" },
+    { "name": "YouTube", "icon": "bi-youtube", "url": "https://www.youtube.com/" }
+  ],
+  "founder": {
+    "name": "Zubair Malik",
+    "nickname": "Zee",
+    "initials": "ZM",
+    "role": "Founder & CEO",
+    "image": "assets/images/about/founder.jpg",
+    "imageAlt": "Portrait of Zee Zubair Malik, founder of ZEE-R Innovations",
+    "tagline": "Some companies are started. This one was dreamed about for years first.",
+    "bio": "Zubair Malik is the founder of ZEE-R Innovations, and the studio is his dream before it is anything else. Long before there was a company name, a portfolio or a first invoice, there was a clear picture in his head: one place where websites, software, brands and campaigns were built by the same people, to the same standard, and handed over without excuses. That picture stayed with him for years — through late nights learning to code, through freelance projects run from a single laptop, and through every client who taught him what to keep and what to leave behind.\n\nBuilding the company took time, and he wanted it that way. Instead of renting credibility with investors or a large team, he spent years earning it one project at a time — writing the code himself, shaping the layouts himself, taking the first call and the final revision personally. Every service ZEE-R offers today exists because he learned it hands-on and refused to sell anything he could not deliver himself.\n\nThat is still how the studio runs. Zubair leads each engagement from the first conversation to launch, keeps strategy, design and engineering in one pair of hands, and stays reachable long after the invoice is paid. The dream was never to become the biggest agency in the room. It was to build one that clients can trust with the work that matters most to them.",
+    "shortBio": "Zubair Malik is the founder of ZEE-R Innovations and the person behind its long-held dream: one studio where web development, custom software, branding and digital marketing are built to the same standard and handed over without excuses. He still leads every project hands-on, from the first conversation to launch.",
+    "profile": {
+      "eyebrow": "Founder profile",
+      "intro": "Zubair Malik founded ZEE-R Innovations and still leads it hands-on — strategy, design and engineering held in one pair of hands from the first conversation to launch.",
+      "biography": [
+        "Zubair Malik is the founder of ZEE-R Innovations, a digital solutions studio in Pakistan that builds websites, custom software, brand identities and growth campaigns for ambitious businesses. He is the person clients speak to first and the person who signs off the final build.",
+        "The studio began as a picture he held onto for years: one place where websites, software, brands and campaigns were built by the same people, to the same standard, and handed over without excuses. That picture survived late nights learning to code, freelance projects run from a single laptop, and every client who taught him what to keep and what to leave behind.",
+        "Building the company took time, and he wanted it that way. Instead of renting credibility with investors or a large team, he earned it one project at a time — writing the code himself, shaping the layouts himself, taking the first call and the final revision personally. Every service ZEE-R offers today exists because he learned it hands-on and refused to sell anything he could not deliver himself.",
+        "Today he leads each engagement from discovery to launch: agreeing the scope in writing, directing the interface work, reviewing the engineering, and staying reachable long after the invoice is paid. The ambition was never to become the biggest agency in the room — it was to build one that clients can trust with the work that matters most to them."
+      ],
+      "journey": [
+        { "period": "The early years", "title": "Learning by building", "text": "No agency apprenticeship and no shortcuts: the craft came from building real things for real people, one project at a time, and keeping whatever survived contact with a client." },
+        { "period": "Freelance years", "title": "One laptop, real constraints", "text": "Freelance work paid the bills and doubled as research — what clients actually needed, where larger agencies kept letting them down, and what a smaller, more honest studio could do differently." },
+        { "period": "Founding ZEE-R", "title": "A held idea becomes a studio", "text": "ZEE-R Innovations was built without outside investment: a name, a mark, a standard and a first client. Every service was added only after he could deliver it himself." },
+        { "period": "Today", "title": "Founder-led delivery", "text": "Zubair leads scope, design direction and engineering on every engagement, then hands over the source files, accounts and documentation so clients are never locked in." }
+      ],
+      "expertise": [
+        { "title": "Web development", "text": "Fast, responsive, search-ready websites built on semantic HTML and clean CSS — the kind of structure that still makes sense a year after launch." },
+        { "title": "Custom software", "text": "Web applications and internal tools designed around the way a team already works: roles, records, billing, reporting and the edge cases that break a demo." },
+        { "title": "Brand & design", "text": "Identity, layout and typography direction, so the website, the software and the campaigns all look like they came from the same company." },
+        { "title": "Search & growth", "text": "Technical SEO, content structure and paid campaigns measured against enquiries rather than impressions." }
+      ],
+      "achievements": [
+        "Founded ZEE-R Innovations and grew it project by project, without outside investment.",
+        "Designed and built Market Link, a farmer-to-market platform with live locations, open or closed status and online ordering.",
+        "Built Smart Society, a society management system covering residents, visitors, maintenance billing and complaints.",
+        "Delivered Buyzeno, an e-commerce store with catalogue, guest checkout, order tracking and after-sale order services.",
+        "Leads every engagement personally and hands over source files, accounts and documentation at launch."
+      ],
+      "company": {
+        "intro": [
+          "ZEE-R Innovations is a digital solutions studio. We design and build websites and web applications, develop custom business software, and support brands with digital marketing, SEO, advertising and graphic design.",
+          "Most clients arrive for one project and stay for the rest. Because the same team builds the site and then runs the SEO, the campaigns and the brand work, every touchpoint moves in the same direction."
+        ],
+        "vision": "A studio known for work that holds up years after launch: websites and platforms that are still fast, still clear and still earning their place.",
+        "mission": "To give growing businesses the quality of digital work usually reserved for larger companies — considered, functional and honest about what it can achieve."
+      },
+      "brand": {
+        "title": "Built on Identity. Driven by Innovation.",
+        "text": [
+          "The identity was drawn before the first client project and has not needed a redesign since: a chrome ribbon R crossed by crimson light, set against near-black surfaces, deep red accents and metal-white type.",
+          "The wordmark carries the founder's own name. The standard it signals — considered type, disciplined spacing, plain language — is applied to every page, proposal and handover the studio produces."
+        ],
+        "points": [
+          "Mark: a chrome-and-red R used across the header, favicon and launch screen.",
+          "Palette: near-black surfaces, crimson red accents and metal white.",
+          "Type: Instrument Sans for structure, Instrument Serif for emphasis.",
+          "Voice: plain, specific and honest about what a project can achieve."
+        ]
+      },
+      "monogram": "ZM",
+      "gallery": [
+        { "src": "assets/images/about/founder.jpg", "alt": "Zee Zubair Malik, founder of ZEE-R Innovations, photographed in a dark suit against blue and magenta light", "caption": "Zee Zubair Malik — Founder of ZEE-R Innovations", "width": 1254, "height": 1254 },
+        { "src": "assets/images/founder/zubair-malik-zee-r-innovations-career-expo.webp", "alt": "Zubair Malik, founder of ZEE-R Innovations, in a navy blazer at a career expo in Pakistan", "caption": "At a career expo in Pakistan", "width": 1200, "height": 1600 },
+        { "src": "assets/images/founder/zubair-malik-zee-r-innovations-tech-expo.webp", "alt": "Zubair Malik, founder and CEO of ZEE-R Innovations, at a technology expo in Pakistan", "caption": "Technology expo — exhibition floor", "width": 1168, "height": 1600 },
+        { "src": "assets/images/founder/zubair-malik-aptech-vision-expo.webp", "alt": "Photo collage from the Aptech Vision career expo attended by Zubair Malik of ZEE-R Innovations, including his event badge and the exhibition hall", "caption": "Aptech Vision expo — badge, hall and moments", "width": 688, "height": 1216 },
+        { "src": "assets/images/founder/zubair-malik-zee-r-innovations-working-session.webp", "alt": "Zubair Malik of ZEE-R Innovations during an evening working session over coffee", "caption": "An evening working session", "width": 688, "height": 1173 },
+        { "src": "assets/images/founder/zubair-malik-zee-r-innovations-traditional-wear.webp", "alt": "Zubair Malik, founder of ZEE-R Innovations, in traditional shalwar kameez at a shopping mall", "caption": "Away from the desk — traditional wear", "width": 900, "height": 1600 },
+        { "src": "assets/images/founder/zee-r-innovations-team-networking-event.webp", "alt": "Zubair Malik and colleagues at a networking event for ZEE-R Innovations in Pakistan", "caption": "Colleagues and friends at a networking event", "width": 824, "height": 1080 },
+        { "src": "assets/images/brand/icon-source.webp", "alt": "The ZEE-R brand mark: a brushed chrome R crossed by red light", "caption": "The ZEE-R mark — brushed chrome and red light", "width": 1248, "height": 848 },
+        { "src": "assets/images/about/studio.jpg", "alt": "The ZEE-R studio interior at night with a dark meeting table and blue lighting", "caption": "The studio at night — where projects are reviewed", "width": 1392, "height": 752 },
+        { "src": "assets/images/hero/hero-3.jpg", "alt": "A ZEE-R workstation with two monitors lit in blue in a dark studio", "caption": "The workstation behind client builds", "width": 1392, "height": 752 },
+        { "src": "assets/images/founder/workspace.jpg", "alt": "A development workstation with code on screen, a notebook and headphones", "caption": "A working setup during a build cycle", "width": 1600, "height": 1065 }
+      ]
+    },
+    "facts": [
+      { "label": "Based in", "value": "Pakistan" },
+      { "label": "Role", "value": "Founder & CEO" },
+      { "label": "Built", "value": "ZEE-R Innovations, from scratch" },
+      { "label": "Works hands-on", "value": "Code, design, brand & growth" }
+    ],
+    "linkedin": "https://www.linkedin.com/",
+    "note": "Biography, profile and gallery content live here and are used by the homepage Explore panel and /author/zubair-malik.html. Replace the LinkedIn URL with the verified profile before publishing."
+  },
+  "nav": [
+    { "label": "Home", "href": "index.html", "key": "home" },
+    { "label": "About", "href": "about.html", "key": "about" },
+    { "label": "Services", "href": "services.html", "key": "services" },
+    { "label": "Projects", "href": "projects.html", "key": "projects" },
+    { "label": "FAQ", "href": "faq.html", "key": "faq" },
+    { "label": "Contact", "href": "contact.html", "key": "contact" }
+  ],
+  "hero": {
+    "slides": [
+      {
+        "eyebrow": "Digital Solutions Studio",
+        "heading": "Turning Ideas Into Digital Experiences.",
+        "accent": "Digital Experiences.",
+        "description": "We create meaningful digital solutions that help businesses grow, connect, and move forward.",
+        "video": "assets/videos/hero-1.mp4",
+        "poster": "assets/images/hero/hero-1.jpg",
+        "primaryCta": { "label": "Explore Our Work", "href": "projects.html" },
+        "secondaryCta": { "label": "Let's Discuss Your Project", "href": "contact.html" }
+      },
+      {
+        "eyebrow": "Web & Software Engineering",
+        "heading": "Built to Hold Up Under Real Use.",
+        "accent": "Real Use.",
+        "description": "From custom websites to the software your team runs on every day, we build for speed, clarity and the way work actually happens.",
+        "video": "assets/videos/hero-2.mp4",
+        "poster": "assets/images/hero/hero-2.jpg",
+        "primaryCta": { "label": "Explore Our Services", "href": "services.html" },
+        "secondaryCta": { "label": "Start a Conversation", "href": "contact.html" }
+      },
+      {
+        "eyebrow": "Brand, Content & Growth",
+        "heading": "A Brand People Remember. Growth You Can Measure.",
+        "accent": "Growth You Can Measure.",
+        "description": "Identity, content and campaigns built around one clear strategy, so every touchpoint moves your business in the same direction.",
+        "video": "assets/videos/hero-3.mp4",
+        "poster": "assets/images/hero/hero-3.jpg",
+        "primaryCta": { "label": "View Our Services", "href": "services.html" },
+        "secondaryCta": { "label": "Book a Consultation", "href": "contact.html" }
+      }
+    ],
+    "slideDuration": 8000
+  },
+  "showreel": {
+    "eyebrow": "Inside the studio",
+    "heading": "The Work Behind the Work.",
+    "description": "Strategy sessions, design reviews, late-stage testing and the small decisions that make a product feel finished. This is where your project takes shape.",
+    "video": "assets/videos/hero-3.mp4",
+    "poster": "assets/images/hero/hero-3.jpg",
+    "caption": "ZEE-R Innovations"
+  },
+  "process": [
+    { "number": "01", "title": "Discovery", "icon": "bi-compass", "description": "We start with your goals, your customers and the constraints you are working within. No assumptions, no templates." },
+    { "number": "02", "title": "Planning", "icon": "bi-diagram-3", "description": "Scope, structure, technology and timeline are agreed in writing, so everyone knows what is being built and why." },
+    { "number": "03", "title": "Design & Development", "icon": "bi-pen", "description": "Interface design and engineering move together, with review points where you can see and shape the work." },
+    { "number": "04", "title": "Testing & Refinement", "icon": "bi-bug", "description": "We test on real devices, check accessibility and performance, and fix what matters before anyone else sees it." },
+    { "number": "05", "title": "Delivery & Support", "icon": "bi-rocket-takeoff", "description": "Launch, handover and documentation — followed by support on the terms we agreed at the start." }
+  ],
+  "values": [
+    { "title": "Clarity over noise", "icon": "bi-bullseye", "description": "Good digital work is easy to use. We remove what does not serve the goal." },
+    { "title": "Craft in the details", "icon": "bi-bounding-box", "description": "Spacing, wording, loading states, edge cases. The details are the product." },
+    { "title": "Honest communication", "icon": "bi-chat-square-text", "description": "Real timelines, plain language and a straight answer when something changes." },
+    { "title": "Built to last", "icon": "bi-shield-check", "description": "Clean structure and documented decisions, so the work can grow after launch." }
+  ],
+  "capabilities": [
+    { "label": "Front-end engineering", "icon": "bi-code-slash" },
+    { "label": "Web applications", "icon": "bi-window-stack" },
+    { "label": "E-commerce", "icon": "bi-bag" },
+    { "label": "Brand identity", "icon": "bi-vector-pen" },
+    { "label": "Technical SEO", "icon": "bi-graph-up-arrow" },
+    { "label": "Paid media", "icon": "bi-megaphone" },
+    { "label": "Content design", "icon": "bi-type" },
+    { "label": "Analytics", "icon": "bi-bar-chart" }
+  ],
+  "contactSubjects": [
+    "New project enquiry",
+    "Website development",
+    "Custom software",
+    "Digital marketing",
+    "SEO",
+    "Branding & design",
+    "Something else"
+  ],
+  "footer": {
+    "description": "A digital solutions studio for businesses that want their website, software and brand to work as hard as they do.",
+    "copyright": "ZEE-R Innovations. All rights reserved.",
+    "legalNote": "Statistics, projects and testimonials on this website are editable demonstration content."
+  },
+  "sampleContent": {
+    "statistics": false,
+    "projects": false,
+    "testimonials": true
+  }
+}
