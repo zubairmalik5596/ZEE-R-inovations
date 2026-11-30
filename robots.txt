@@ -1,0 +1,7 @@
+# robots.txt — ZEE-R Innovations
+# Demonstration preview pages (/preview/) are excluded with a noindex meta tag, not a crawl block.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://zeerinovation.vercel.app/sitemap.xml
